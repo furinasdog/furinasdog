@@ -17,12 +17,6 @@
 
 以前做 Unity 开发，后来 Unity 自己作死，我就退坑了。
 
-## 项目
-
-- [HonkaiRendering](https://github.com/furinasdog/HonkaiRendering) 是用 UE5 做的 MMD 角色查看器，带卡通渲染。
-- [更好的制谱器](https://github.com/furinasdog/revelation-chart-editor-releases) 是 Godot 制谱工具，这个仓库放 Hub、桌面分支代码和 Windows 发行版。
-- [ExplainV](https://github.com/furinasdog/ExplainV) 是用 Python 写的讲题视频生成工具。
-
 ## 贡献记录
 
 [![过去一年的 GitHub 贡献日历](https://ghchart.rshah.org/furinasdog)](https://github.com/furinasdog?tab=overview)
