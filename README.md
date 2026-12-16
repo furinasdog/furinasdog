@@ -9,7 +9,7 @@
 
 ## 开发与运维
 
-主要写 Python、C++ 和 Go，也做 Linux 运维。前端一窍不通，这页就用 Markdown 写了。
+主要写 Python、C++ 和 Go，也做 Linux 运维。前端一窍不通，审美拉完了，这页就用 Markdown 写了。
 
 ## 游戏
 
